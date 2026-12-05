@@ -1,4 +1,4 @@
-import streamlit as st
+mport streamlit as st
 from agent import ask
 
 st.set_page_config(page_title="SAP MM P2P AI Agent", page_icon="📦")
