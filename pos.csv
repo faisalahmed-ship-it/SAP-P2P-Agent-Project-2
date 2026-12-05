@@ -1,0 +1,21 @@
+po_number,vendor,material,description,qty_ordered,price,delivery_date
+4500001,Alpha Packaging,M-1002,Cardboard box L,700,1.2,2026-12-13
+4500002,Hansa Fasteners,M-1001,Steel bolts M8,650,0.35,2026-12-09
+4500003,Hansa Fasteners,M-1002,Cardboard box L,150,1.2,2026-11-07
+4500004,Hansa Fasteners,M-1004,Aluminium sheet 2mm,150,22.0,2026-12-08
+4500005,Berlin Metall AG,M-1005,Packing tape,150,2.1,2026-12-08
+4500006,Nordtech GmbH,M-1002,Cardboard box L,150,1.2,2026-12-07
+4500007,Hansa Fasteners,M-1001,Steel bolts M8,1000,0.35,2026-11-21
+4500008,Hansa Fasteners,M-1002,Cardboard box L,650,1.2,2026-11-08
+4500009,Hansa Fasteners,M-1002,Cardboard box L,850,1.2,2026-12-15
+4500010,Alpha Packaging,M-1004,Aluminium sheet 2mm,1000,22.0,2026-12-01
+4500011,Berlin Metall AG,M-1001,Steel bolts M8,1000,0.35,2026-11-21
+4500012,Alpha Packaging,M-1005,Packing tape,200,2.1,2026-11-09
+4500013,Berlin Metall AG,M-1004,Aluminium sheet 2mm,750,22.0,2026-11-04
+4500014,Nordtech GmbH,M-1005,Packing tape,1000,2.1,2026-12-22
+4500015,Alpha Packaging,M-1005,Packing tape,850,2.1,2026-12-09
+4500016,Nordtech GmbH,M-1001,Steel bolts M8,500,0.35,2026-12-02
+4500017,Nordtech GmbH,M-1001,Steel bolts M8,550,0.35,2026-12-13
+4500018,Spree Electronics,M-1003,Control board v2,700,14.5,2026-12-14
+4500019,Spree Electronics,M-1003,Control board v2,350,14.5,2026-12-11
+4500020,Nordtech GmbH,M-1002,Cardboard box L,550,1.2,2026-11-10
